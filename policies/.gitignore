@@ -1,0 +1,3 @@
+# Policy files are not distributed with the repository; put your own here.
+*.onnx
+*.pt

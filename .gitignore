@@ -1,0 +1,17 @@
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Run outputs
+logs/
+outputs/
+wandb/
+MUJOCO_LOG.TXT
+
+# Policy files are not distributed (see policies/README.md)
+*.onnx
+*.pt
+*.pth
